@@ -1,0 +1,10 @@
+
+
+services:
+  resume-ai:
+    build: .
+    container_name: resume_ai_container
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app

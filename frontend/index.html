@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ATS Resume Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<h2>Resume AI</h2>
+
+<button onclick="showSection('upload')">📄 Resume Analyzer</button>
+
+<button onclick="showSection('rank')">🏆 Resume Ranking</button>
+
+<button onclick="showSection('analytics')">📊 Analytics Dashboard</button>
+
+</div>
+
+
+<!-- MAIN CONTENT -->
+
+<div class="content">
+
+
+<!-- UPLOAD SECTION -->
+
+<div id="upload" class="section analyzer-container">
+
+<h2>Resume ATS Analyzer</h2>
+
+<div class="upload-box">
+
+<input type="file" id="resumeFile">
+
+<p>Drag & drop your resume PDF or click to upload</p>
+
+</div>
+
+<textarea id="jobDesc" placeholder="Paste Job Description"></textarea>
+
+<button onclick="uploadResume()">Analyze Resume</button>
+
+<div class="result-box">
+
+<p id="scoreResult"></p>
+
+</div>
+
+</div>
+
+
+<!-- RANK SECTION -->
+
+<div id="rank" class="section dashboard" style="display:none;">
+
+<h2>Top Ranked Resumes</h2>
+
+<button onclick="loadRankings()">Load Rankings</button>
+
+<ul id="rankingList" class="ranking-list"></ul>
+
+</div>
+
+
+<!-- ANALYTICS SECTION -->
+
+<div id="analytics" class="section dashboard" style="display:none;">
+
+<h2>ATS Analytics Dashboard</h2>
+
+<button onclick="loadAnalytics()">Show Top Resumes</button>
+
+<ul id="analyticsList" class="ranking-list"></ul>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
